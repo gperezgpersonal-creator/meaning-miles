@@ -2,7 +2,7 @@ import React from 'react';
 
 const testimonials = [
     {
-        image: 'https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?q=80&w=1974&auto=format&fit=crop', // Group/Concert
+        image: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&w=2333&auto=format&fit=crop', // Concert Crowd
         quote: "Nunca pensé que ver a mi banda favorita fuera tan fácil. Epic Miles se encargó de todo.",
         author: "Javier, CDMX",
         category: "EPIC"

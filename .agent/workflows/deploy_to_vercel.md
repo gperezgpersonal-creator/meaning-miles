@@ -60,3 +60,23 @@ If you just want to see it live immediately without setting up a remote GitHub r
 ## Important Note on Environment Variables
 
 If your project uses any `.env` keys (API keys, etc.), remember to add them in the Vercel Dashboard under **Settings > Environment Variables**.
+
+# How to Update Your Site
+
+Since you connected your project via GitHub (Option 1), updating is very simple. Vercel watches your repository for changes.
+
+**The Workflow:**
+
+1.  **Make Changes:** Edit your code locally on your computer.
+2.  **Save & Commit:**
+    ```bash
+    git add .
+    git commit -m "Descripción de tus cambios (ej: actualizar color del footer)"
+    ```
+3.  **Push to Cloud:**
+    ```bash
+    git push
+    ```
+
+**That's it!**
+Vercel will detect the new commit on GitHub and automatically start building the new version. In 1-2 minutes, your changes will be live. You don't need to do anything inside Vercel.
