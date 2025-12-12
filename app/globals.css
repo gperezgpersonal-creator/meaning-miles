@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  /* Deep Charcoal Background */
+  --color-deep-charcoal: #121212;
+
+  /* Neon Palette */
+  --color-neon-magenta: #FF00FF;
+  /* Epic Miles */
+  --color-neon-lime: #CCFF00;
+  /* Grow Miles */
+  --color-neon-violet: #8A2BE2;
+  /* Venture Miles */
+  --color-solar-orange: #FF8c00;
+  --color-warm-ochre: #DAA520;
+  --color-caribbean-turquoise: #40E0D0;
+  --color-cream-white: #FFFFF0;
+  /* MICE */
+  --color-laser-blue: #00FFFF;
+  --color-neon-orange: #FFAA00;
+  /* Epic Miles */
+  --color-fire-red: #FF4500;
+
+
+  --background: var(--color-deep-charcoal);
+  --foreground: #ffffff;
+}
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-outfit);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-deep-charcoal: var(--color-deep-charcoal);
+  --color-neon-magenta: var(--color-neon-magenta);
+  --color-neon-lime: var(--color-neon-lime);
+  --color-neon-violet: var(--color-neon-violet);
+  --color-neon-violet: var(--color-neon-violet);
+  --color-laser-blue: var(--color-laser-blue);
+  --color-neon-orange: var(--color-neon-orange);
+  --color-fire-red: var(--color-fire-red);
+  --color-solar-orange: var(--color-solar-orange);
+  --color-warm-ochre: var(--color-warm-ochre);
+  --color-caribbean-turquoise: var(--color-caribbean-turquoise);
+  --color-cream-white: var(--color-cream-white);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out forwards;
+}
