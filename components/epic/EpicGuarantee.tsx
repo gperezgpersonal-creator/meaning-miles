@@ -2,8 +2,10 @@ import React from 'react';
 
 const EpicGuarantee = () => {
     return (
-        <section className="bg-black py-24 border-b border-white/10">
-            <div className="container mx-auto px-4">
+        <section className="relative py-24 border-b border-white/10 overflow-hidden">
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-20" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black via-black/90 to-black" />
+            <div className="relative z-10 container mx-auto px-4">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-black italic text-white uppercase tracking-tighter mb-4">
                         THE EPIC <span className="text-neon-magenta">GUARANTEE</span>

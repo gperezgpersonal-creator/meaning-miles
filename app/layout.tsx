@@ -16,7 +16,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Meaning Miles | Vivid Travel",
-  description: "Sentir el mundo > Ver el mundo. Viajes que cambian vidas.",
+  description: "Haz que cada milla cuente > Viajes con propósito. Viajes que cambian vidas.",
 };
 
 import Footer from "@/components/layout/Footer";

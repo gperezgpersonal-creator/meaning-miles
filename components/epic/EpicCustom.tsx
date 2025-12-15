@@ -2,11 +2,12 @@ import React from 'react';
 
 const EpicCustom = () => {
     return (
-        <section className="bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')] bg-black py-24 relative overflow-hidden">
+        <section className="bg-[url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center py-24 relative overflow-hidden">
+            <div className="absolute inset-0 bg-black/80 backdrop-blur-sm" />
             {/* Abstract Visuals */}
             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-fire-red/20 rounded-full blur-[128px] pointer-events-none" />
 
-            <div className="container mx-auto px-4 flex flex-col items-center text-center">
+            <div className="relative z-10 container mx-auto px-4 flex flex-col items-center text-center">
                 <div className="border-2 border-neon-magenta/50 p-12 max-w-4xl relative bg-black/50 backdrop-blur-sm">
                     {/* Decorative corners */}
                     <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-neon-magenta" />

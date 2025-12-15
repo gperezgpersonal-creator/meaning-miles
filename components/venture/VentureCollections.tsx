@@ -4,7 +4,7 @@ const collections = [
     {
         title: "HONEYMOONERS",
         subtitle: "Romance",
-        image: "https://images.unsplash.com/photo-1590523277742-abdc1fa8e2bc?q=80&w=2574&auto=format&fit=crop", // Maldives/Bungalow
+        image: "https://images.unsplash.com/photo-1540206351-d6465b3ac5c1?q=80&w=2600&auto=format&fit=crop", // Overwater Bungalow/Maldives
         desc: "El inicio perfecto para su historia juntos. Detalles románticos, privacidad y destinos de ensueño.",
         cta: "VER LUNAS DE MIEL",
         cols: "md:col-span-2",
@@ -13,7 +13,7 @@ const collections = [
     {
         title: "FAMILY FUN",
         subtitle: "Familias / Disney",
-        image: "https://images.unsplash.com/photo-1541336032412-204896e008bf?q=80&w=2567&auto=format&fit=crop", // Fun/Theme Park vibe
+        image: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=2600&auto=format&fit=crop", // Disney Castle Logic
         desc: "Magia para ellos, descanso para ti. Logística pensada para que todos disfruten.",
         cta: "VER DISNEY Y PLAYAS",
         cols: "md:col-span-1",
@@ -22,7 +22,7 @@ const collections = [
     {
         title: "EUROTRIPS & CULTURA",
         subtitle: "Exploradores",
-        image: "https://images.unsplash.com/photo-1493976040378-831d6b38c3ed?q=80&w=2670&auto=format&fit=crop", // Europe/Colosseum
+        image: "https://images.unsplash.com/photo-1520175480921-4edfa2983e0f?q=80&w=2600&auto=format&fit=crop", // Cinque Terre/Italy
         desc: "Historia, gastronomía y arte. Circuitos diseñados para ver lo imperdible y descubrir lo secreto.",
         cta: "DESCUBRIR EL MUNDO",
         cols: "md:col-span-1",
@@ -31,7 +31,7 @@ const collections = [
     {
         title: "QUICK ESCAPES",
         subtitle: "Fin de Semana",
-        image: "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=2670&auto=format&fit=crop", // Vineyard/Beach nearby
+        image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2600&auto=format&fit=crop", // Lake/Nature Weekend
         desc: "¿Necesitas un respiro ya? Escapadas cortas para recargar energía sin ir muy lejos.",
         cta: "ESCAPADAS EXPRESS",
         cols: "md:col-span-2",

@@ -40,12 +40,22 @@ const GrowProblemSolution = () => {
                         </div>
                     </div>
                     <div className="relative h-[600px] rounded-2xl overflow-hidden group">
-                        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1512356551609-b4f5aa1a918a?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110" />
+                        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=2021&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110" />
                         <div className="absolute inset-0 bg-gradient-to-t from-deep-charcoal/80 to-transparent" />
                         <div className="absolute bottom-10 left-10 right-10 p-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-xl">
                             <p className="text-neon-lime font-mono text-sm mb-2">TESTIMONIO</p>
                             <p className="italic text-gray-200">"Llegué buscando un descanso y regresé con una nueva visión de mi vida. Fue más que un viaje."</p>
-                            <p className="text-right mt-2 text-white font-bold">— Carlos M., CEO</p>
+                            <div className="flex items-center justify-end gap-3 mt-4">
+                                <div>
+                                    <p className="text-white font-bold leading-tight">Carlos M.</p>
+                                    <p className="text-gray-400 text-xs">CEO & Founder</p>
+                                </div>
+                                <img
+                                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+                                    alt="Carlos M."
+                                    className="w-12 h-12 rounded-full border-2 border-neon-lime/50 object-cover"
+                                />
+                            </div>
                         </div>
                     </div>
                 </div>

@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from 'react';
+import Link from 'next/link';
 
 const experiences = [
     {
@@ -99,9 +100,16 @@ const GrowCatalog = () => {
                                 <div className="h-0 overflow-hidden group-hover:h-auto transition-all duration-300">
                                     <p className="text-gray-300 text-sm mb-2 mt-2">{exp.description}</p>
                                     <p className="text-xs text-gray-400 mb-4"><span className="text-white">Ideal para:</span> {exp.idealFor}</p>
-                                    <button className="w-full py-3 bg-neon-lime text-black font-bold text-sm tracking-wider hover:bg-white transition-colors">
-                                        VER ITINERARIO
-                                    </button>
+
+                                    {exp.id === 1 ? (
+                                        <Link href="/grow/deep-reset-patagonia" className="block w-full text-center py-3 bg-neon-lime text-black font-bold text-sm tracking-wider hover:bg-white transition-colors">
+                                            VER ITINERARIO
+                                        </Link>
+                                    ) : (
+                                        <button className="w-full py-3 bg-neon-lime text-black font-bold text-sm tracking-wider hover:bg-white transition-colors">
+                                            VER ITINERARIO
+                                        </button>
+                                    )}
                                 </div>
                                 <div className="group-hover:hidden transition-all duration-300">
                                     <p className="text-xs text-gray-400 mt-2 flex items-center gap-2">

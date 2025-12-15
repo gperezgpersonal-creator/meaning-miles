@@ -3,6 +3,7 @@ import Manifesto from "@/components/home/Manifesto";
 import PrismSection from "@/components/home/PrismSection";
 import WhyUs from "@/components/home/WhyUs";
 import SocialProof from "@/components/home/SocialProof";
+import BlogSection from "@/components/home/BlogSection";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <PrismSection />
       <WhyUs />
       <SocialProof />
+      <BlogSection />
     </main>
   );
 }

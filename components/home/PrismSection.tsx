@@ -8,7 +8,7 @@ const verticals = [
         id: 'epic',
         title: 'EPIC MILES',
         subtitle: 'Adrenalina Pura',
-        description: 'Festivales, Deportes y Conciertos.',
+        description: 'No solo es el destino, es la energía. Festivales, deportes y conciertos que aceleran tu pulso y quedan grabados en tu memoria para siempre.',
         color: 'text-neon-magenta',
         borderColor: 'border-neon-magenta',
         bgGradient: 'from-neon-magenta/20 to-transparent',
@@ -25,7 +25,7 @@ const verticals = [
         id: 'grow',
         title: 'GROW MILES',
         subtitle: 'Pausa y Reinicia',
-        description: 'Retiros, Wellness y Anti-Burnout.',
+        description: 'Desconecta para reconectar. Retiros de wellness y experiencias anti-burnout diseñadas para sanar tu mente y potenciar tu espíritu.',
         color: 'text-neon-lime',
         borderColor: 'border-neon-lime',
         bgGradient: 'from-neon-lime/20 to-transparent',
@@ -42,7 +42,7 @@ const verticals = [
         id: 'mice',
         title: 'MICE WITH MILES',
         subtitle: 'Poder Colectivo',
-        description: 'Convenciones, Incentivos y Experiencias.',
+        description: 'Transforma equipos. Convenciones e incentivos que van más allá de la sala de juntas, creando lazos reales y motivación duradera.',
         color: 'text-neon-violet',
         borderColor: 'border-neon-violet',
         bgGradient: 'from-neon-violet/20 to-transparent',
@@ -59,7 +59,7 @@ const verticals = [
         id: 'venture',
         title: 'VENTURE MILES',
         subtitle: 'Tu Mundo, Tus Reglas',
-        description: 'Vacaciones a medida y escapadas perfectas.',
+        description: 'El lujo de ser tú mismo. Viajes a la medida, escapadas exclusivas y aventuras diseñadas específicamente para tu forma de ver el mundo.',
         color: 'text-neon-orange',
         borderColor: 'border-neon-orange',
         bgGradient: 'from-neon-orange/20 to-transparent',
@@ -78,7 +78,7 @@ const PrismSection = () => {
     const [activeId, setActiveId] = useState('epic');
 
     return (
-        <section className="h-[800px] bg-black flex flex-col md:flex-row overflow-hidden">
+        <section className="h-[600px] bg-black flex flex-col md:flex-row overflow-hidden">
             {verticals.map((vertical) => {
                 const isActive = activeId === vertical.id;
 
@@ -100,7 +100,7 @@ const PrismSection = () => {
                         </div>
 
                         {/* Content Container */}
-                        <div className="relative z-10 h-full flex flex-col justify-end p-8">
+                        <Link href={`/${vertical.id}`} className="relative z-10 h-full flex flex-col justify-end p-8 w-full">
 
                             {/* Collapsed State Title (Vertical Text on Desktop) */}
                             <div className={`
@@ -122,64 +122,26 @@ const PrismSection = () => {
                                     {vertical.icon}
                                 </div>
 
-                                <h3 className={`text-4xl md:text-6xl font-bold text-white mb-2 uppercase italic`}>
+                                <h3 className={`text-4xl md:text-5xl font-bold text-white mb-2 uppercase italic`}>
                                     {vertical.title}
                                 </h3>
 
-                                <p className={`text-xl md:text-2xl ${vertical.color} font-medium mb-4`}>
+                                <p className={`text-xl ${vertical.color} font-medium mb-4`}>
                                     {vertical.subtitle}
                                 </p>
 
-                                <p className="text-gray-300 text-lg mb-8 max-w-md">
+                                <p className="text-gray-300 text-lg mb-8 max-w-md hidden md:block">
                                     {vertical.description}
                                 </p>
 
-                                {vertical.id === 'grow' ? (
-                                    <Link href="/grow">
-                                        <button className={`
-                                        ${vertical.buttonColor} text-black font-bold px-8 py-3 
-                                        hover:bg-white transition-colors duration-300 uppercase tracking-wider
-                                        `}>
-                                            {vertical.cta}
-                                        </button>
-                                    </Link>
-                                ) : vertical.id === 'epic' ? (
-                                    <Link href="/epic">
-                                        <button className={`
-                                        ${vertical.buttonColor} text-black font-bold px-8 py-3 
-                                        hover:bg-white transition-colors duration-300 uppercase tracking-wider
-                                        `}>
-                                            {vertical.cta}
-                                        </button>
-                                    </Link>
-                                ) : vertical.id === 'mice' ? (
-                                    <Link href="/mice">
-                                        <button className={`
-                                        ${vertical.buttonColor} text-black font-bold px-8 py-3 
-                                        hover:bg-white transition-colors duration-300 uppercase tracking-wider
-                                        `}>
-                                            {vertical.cta}
-                                        </button>
-                                    </Link>
-                                ) : vertical.id === 'venture' ? (
-                                    <Link href="/venture">
-                                        <button className={`
-                                        ${vertical.buttonColor} text-black font-bold px-8 py-3 
-                                        hover:bg-white transition-colors duration-300 uppercase tracking-wider
-                                        `}>
-                                            {vertical.cta}
-                                        </button>
-                                    </Link>
-                                ) : (
-                                    <button className={`
+                                <span className={`
                                     ${vertical.buttonColor} text-black font-bold px-8 py-3 
-                                    hover:bg-white transition-colors duration-300 uppercase tracking-wider
+                                    hover:bg-white transition-colors duration-300 uppercase tracking-wider inline-block
                                     `}>
-                                        {vertical.cta}
-                                    </button>
-                                )}
+                                    {vertical.cta}
+                                </span>
                             </div>
-                        </div>
+                        </Link>
 
                         {/* Neon Border on active */}
                         {isActive && (

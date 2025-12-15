@@ -6,7 +6,7 @@ const MiceHero = () => {
         <section className="relative w-full h-screen overflow-hidden flex items-center justify-center">
             {/* Background Video Placeholder */}
             <div className="absolute inset-0 bg-black">
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2669&auto=format&fit=crop')] bg-cover bg-center opacity-60 mix-blend-luminosity" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-60 mix-blend-luminosity" />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#001020]/90 via-[#001020]/50 to-transparent" />
             </div>
 
@@ -18,9 +18,9 @@ const MiceHero = () => {
                 </Link>
             </div>
 
-            <div className="relative z-10 container mx-auto px-4">
+            <div className="relative z-10 container mx-auto px-4 mt-24">
                 <div className="max-w-4xl">
-                    <p className="text-laser-blue font-bold tracking-[0.3em] uppercase mb-4 text-sm animate-fade-in-up">MICE WITH MILES</p>
+
                     <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-8 leading-tight animate-fade-in-up delay-100">
                         <span className="block text-white">CULTURA QUE SE VIAJA.</span>
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-laser-blue to-white">RESULTADOS QUE SE SIENTEN.</span>

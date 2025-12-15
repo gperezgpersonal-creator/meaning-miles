@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const EpicFooter = () => {
     return (
@@ -13,9 +14,11 @@ const EpicFooter = () => {
 
                 <div className="inline-block bg-black p-8 transform -rotate-2 hover:rotate-0 transition-transform duration-300">
                     <p className="text-white font-bold uppercase tracking-widest mb-4 animate-pulse text-sm">Tiempo Limitado</p>
-                    <button className="bg-neon-magenta text-white font-black text-2xl md:text-4xl px-12 py-6 uppercase hover:bg-white hover:text-black transition-colors italic shadow-[10px_10px_0px_rgba(255,255,255,0.2)]">
-                        ASEGURA TU LUGAR AHORA
-                    </button>
+                    <Link href="/contact">
+                        <button className="bg-neon-magenta text-white font-black text-2xl md:text-4xl px-12 py-6 uppercase hover:bg-white hover:text-black transition-colors italic shadow-[10px_10px_0px_rgba(255,255,255,0.2)]">
+                            ASEGURA TU LUGAR AHORA
+                        </button>
+                    </Link>
                 </div>
 
                 <p className="mt-12 text-black/60 font-medium font-mono text-sm">

@@ -13,7 +13,7 @@ const Hero = () => {
             {/* Content Layer */}
             <div className="relative z-10 container mx-auto px-4 text-center">
                 <h1 className="text-5xl md:text-7xl lg:text-9xl font-bold tracking-tighter mb-6 animate-fade-in-up flex flex-col items-center">
-                    <div className="relative w-96 h-64 md:w-[32rem] md:h-80 -mb-10">
+                    <div className="relative w-72 h-48 md:w-[32rem] md:h-80 -mb-8 md:-mb-10">
                         <Image
                             src="/logo.png"
                             alt="Meaning Miles Logo"
@@ -22,11 +22,11 @@ const Hero = () => {
                             priority
                         />
                     </div>
-                    <span className="bg-clip-text text-transparent bg-gradient-to-r from-neon-magenta via-neon-violet to-neon-orange">
-                        SENTIR EL MUNDO
+                    <span className="text-3xl md:text-6xl lg:text-9xl bg-clip-text text-transparent bg-gradient-to-r from-neon-magenta via-neon-violet to-neon-orange px-4 leading-tight">
+                        HAZ QUE CADA MILLA CUENTE
                     </span>
-                    <span className="block text-3xl md:text-5xl lg:text-6xl text-white mt-4 font-light">
-                        {'>'} VER EL MUNDO
+                    <span className="block text-xl md:text-5xl lg:text-6xl text-white mt-4 font-light">
+                        {'>'} VIAJES CON PROPÓSITO
                     </span>
                 </h1>
 

@@ -6,7 +6,7 @@ const EpicHero = () => {
         <section className="relative w-full h-screen overflow-hidden flex items-center justify-center">
             {/* Background Video Placeholder */}
             <div className="absolute inset-0 bg-black">
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1459749411177-d4a428c3e8cb?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-70 mix-blend-hard-light" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1459749411177-d4a428c3e8cb?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-60 animate-pulse-slow" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/40" />
             </div>
 
@@ -20,8 +20,8 @@ const EpicHero = () => {
 
             <div className="relative z-10 container mx-auto px-4 text-center">
                 <h1 className="text-6xl md:text-8xl lg:text-9xl font-black italic tracking-tighter mb-6 font-heading transform -skew-x-6">
-                    <span className="block text-white mb-2" style={{ textShadow: '4px 4px 0px #FF00FF' }}>VIVE LA HISTORIA.</span>
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-magenta via-fire-red to-neon-orange">NO LA VEAS POR TV.</span>
+                    <span className="block text-white mb-2" style={{ textShadow: '4px 4px 0px #FF00FF' }}>LA VIDA ES CORTA.</span>
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-magenta via-fire-red to-neon-orange">VÍVELA ÉPICA.</span>
                 </h1>
 
                 <p className="max-w-3xl mx-auto text-xl md:text-2xl text-gray-200 mb-12 font-medium italic">

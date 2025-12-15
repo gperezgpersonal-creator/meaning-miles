@@ -6,7 +6,7 @@ const events = [
         title: "Tomorrowland 2025",
         subtitle: "Bélgica",
         category: "MUSIC & FESTIVALS",
-        image: "https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?q=80&w=2070&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=2070&q=80", // Alternative Tomorrowland/Festival
         includes: "Full Madness Pass + DreamVille + Vuelos",
         price: "Desde $1,800 USD",
         urgent: "Últimos Lugares"
@@ -16,7 +16,7 @@ const events = [
         title: "World Tour: Coldplay",
         subtitle: "Londres, Wembley",
         category: "MUSIC & FESTIVALS",
-        image: "https://images.unsplash.com/photo-1470229722913-7ea051c24efc?q=80&w=2670&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=2070&q=80", // Alternative Coldplay/Concert
         includes: "Boleto Garantizado + Hotel 4* + Traslados",
         price: "Desde $950 USD",
         urgent: "Venta Flash"
@@ -26,7 +26,7 @@ const events = [
         title: "F1 Gran Premio",
         subtitle: "Las Vegas",
         category: "SPORTS & ADRENALINE",
-        image: "https://images.unsplash.com/photo-1535136894562-67ae404dd740?q=80&w=2670&auto=format&fit=crop", // Using generic F1-like or fast car image
+        image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=2670&auto=format&fit=crop", // Car Racing
         includes: "Grada Principal / Paddock Club + Hospedaje",
         price: "Desde $2,200 USD",
         urgent: null
@@ -36,7 +36,7 @@ const events = [
         title: "Champions League Final",
         subtitle: "Munich 2025",
         category: "SPORTS & ADRENALINE",
-        image: "https://images.unsplash.com/photo-1522778119026-d647f0565c6a?q=80&w=2670&auto=format&fit=crop", // Stadium
+        image: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=2670&q=80", // Soccer Stadium detailed
         includes: "Entrada Oficial + Hospitality + Vuelo",
         price: "Cotizar Ahora",
         urgent: "Waitlist Abierta"
